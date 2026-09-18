@@ -4,7 +4,7 @@
 </p>
 
 
-<img src="https://githubcard.com/g/DNLaUkrx.svg"/>
+
 
 <p align="center">
   
