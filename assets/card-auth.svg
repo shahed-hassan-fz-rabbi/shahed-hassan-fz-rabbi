@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="120" viewBox="0 0 360 120" role="img" aria-label="Secure Auth — TOTP and JWT">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#3A1B12"/><animate attributeName="x1" values="0;.4;0" dur="8s" repeatCount="indefinite"/></linearGradient></defs>
+  <rect width="360" height="120" rx="18" fill="url(#g)" stroke="#F5A67C" stroke-width="1.5"/>
+  <text x="24" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="28">🔐</text>
+  <text x="62" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff">Secure Auth</text>
+  <text x="62" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#C9D1D9">TOTP 2FA · HTTP-only JWT</text>
+  <text x="62" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#F5A67C">reCAPTCHA · Rate limits →</text>
+  <circle cx="328" cy="28" r="4" fill="#F5A67C"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle>
+</svg>

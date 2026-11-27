@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Animated planet">
+  <defs>
+    <radialGradient id="p" cx="0.35" cy="0.35" r="0.8"><stop offset="0%" stop-color="#FFE3C2"/><stop offset="35%" stop-color="#F5A67C"/><stop offset="75%" stop-color="#E07A4A"/><stop offset="100%" stop-color="#8A3D1E"/></radialGradient>
+    <filter id="g" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g fill="#fff">
+    <circle cx="30" cy="40" r="2"><animate attributeName="opacity" values="1;.15;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="268" cy="52" r="2.2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="252" cy="248" r="1.8"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="6s" repeatCount="indefinite"/>
+    <circle cx="150" cy="150" r="72" fill="url(#p)"/>
+    <ellipse cx="150" cy="150" rx="112" ry="28" fill="none" stroke="#48C9B0" stroke-width="3.5" opacity="0.8" transform="rotate(-18 150 150)"/>
+    <path d="M 118 122 Q 150 110 182 126" stroke="#FFE3C2" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M 112 168 Q 150 156 188 172" stroke="#E07A4A" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <circle cx="150" cy="150" r="128" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="3 8" opacity="0.3"/>
+  <circle cx="150" cy="22" r="8" fill="#48C9B0" filter="url(#g)"><animateTransform attributeName="transform" type="rotate" from="0 150 150" to="360 150 150" dur="12s" repeatCount="indefinite"/></circle>
+</svg>
