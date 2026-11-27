@@ -1,10 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=270&color=0:07111F,48:123A4A,100:48C9B0&text=MD%20RABBI%20MIAH&fontColor=EAF8FF&fontSize=46&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descAlignY=62&descSize=16&animation=twinkling" alt="Animated deep-space banner" />
-
-<br />
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=48C9B0&center=true&vCenter=true&width=760&lines=Building+thoughtful%2C+production-ready+web+experiences;Next.js+%7C+TypeScript+%7C+Node.js+%7C+AI;500%2B+algorithmic+problems+solved;Based+in+Bangladesh+%E2%80%94+open+to+great+opportunities" alt="Animated introduction" /></a>
+<img width="100%" src="./assets/interstellar-banner.svg" alt="Md Rabbi Miah — software engineer and full-stack developer, building from Bangladesh" />
 
 <br />
 
@@ -115,7 +111,5 @@ Coursework: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer
 <br />
 
 *Learn deeply. Structure cleanly. Deliver measurable impact.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&height=100&color=0:48C9B0,100:07111F&section=footer" alt="Decorative footer wave" />
 
 </div>

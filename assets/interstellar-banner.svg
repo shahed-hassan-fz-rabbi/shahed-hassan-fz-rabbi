@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" fill="none">
+  <defs>
+    <linearGradient id="space" x1="52" y1="26" x2="1530" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07101D"/>
+      <stop offset=".55" stop-color="#0A1B2A"/>
+      <stop offset="1" stop-color="#102D37"/>
+    </linearGradient>
+    <radialGradient id="nebula" cx="0" cy="0" r="1" gradientTransform="matrix(416 0 0 287 1324 219)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48C9B0" stop-opacity=".36"/>
+      <stop offset=".58" stop-color="#277F88" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#102D37" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx=".32" cy=".22" r=".82">
+      <stop stop-color="#E1D8C6"/>
+      <stop offset=".2" stop-color="#96B9B0"/>
+      <stop offset=".48" stop-color="#427D83"/>
+      <stop offset=".78" stop-color="#183846"/>
+      <stop offset="1" stop-color="#091724"/>
+    </radialGradient>
+    <linearGradient id="atmosphere" x1="1122" y1="89" x2="1442" y2="355" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7D5B5" stop-opacity=".02"/>
+      <stop offset=".62" stop-color="#76E2D0" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#48C9B0" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="1000" y1="188" x2="1530" y2="306" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B6D8D2" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#B6D8D2" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#48C9B0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="865" y1="420" x2="1538" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48C9B0" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#48C9B0" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#F5A67C" stop-opacity=".12"/>
+    </linearGradient>
+    <filter id="glow" x="934" y="7" width="624" height="438" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <clipPath id="planetClip"><circle cx="1291" cy="215" r="151"/></clipPath>
+  </defs>
+
+  <rect width="1600" height="460" rx="22" fill="url(#space)"/>
+  <rect width="1600" height="460" rx="22" fill="url(#nebula)"/>
+
+  <!-- Quiet star field -->
+  <g fill="#E4F6F2">
+    <circle cx="111" cy="75" r="1.4" opacity=".7"/><circle cx="232" cy="326" r="1" opacity=".55"/>
+    <circle cx="318" cy="115" r="1.2" opacity=".52"/><circle cx="427" cy="389" r="1.4" opacity=".6"/>
+    <circle cx="548" cy="69" r="1" opacity=".62"/><circle cx="634" cy="272" r="1.5" opacity=".48"/>
+    <circle cx="752" cy="129" r="1" opacity=".67"/><circle cx="846" cy="350" r="1.3" opacity=".52"/>
+    <circle cx="976" cy="83" r="1.2" opacity=".62"/><circle cx="1089" cy="375" r="1" opacity=".5"/>
+    <circle cx="1518" cy="82" r="1.3" opacity=".62"/><circle cx="1468" cy="390" r="1" opacity=".6"/>
+    <circle cx="91" cy="231" r=".9" opacity=".5"/><circle cx="687" cy="210" r=".9" opacity=".55"/>
+    <circle cx="918" cy="252" r=".8" opacity=".55"/><circle cx="1570" cy="260" r="1" opacity=".6"/>
+  </g>
+  <g fill="#F5A67C">
+    <circle cx="183" cy="177" r="1.3" opacity=".6"><animate attributeName="opacity" values=".25;.85;.25" dur="4.7s" repeatCount="indefinite"/></circle>
+    <circle cx="514" cy="219" r="1.2" opacity=".48"><animate attributeName="opacity" values=".7;.2;.7" dur="5.8s" repeatCount="indefinite"/></circle>
+    <circle cx="824" cy="79" r="1.4" opacity=".5"><animate attributeName="opacity" values=".2;.75;.2" dur="6.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Distant planet and softly lit atmosphere -->
+  <circle cx="1291" cy="215" r="183" fill="#48C9B0" opacity=".2" filter="url(#glow)">
+    <animate attributeName="opacity" values=".13;.23;.13" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1291" cy="215" r="151" fill="url(#planet)"/>
+  <g clip-path="url(#planetClip)">
+    <path d="M1114 151c82 33 161 29 230-12 46-27 91-27 145-5v48c-77-21-123-9-170 17-74 41-143 42-205 14v-62Z" fill="#D5D5C5" opacity=".12"/>
+    <path d="M1126 246c65-20 112-18 169 4 59 23 124 14 198-28v69c-72 55-159 66-232 39-50-18-90-13-135 1v-85Z" fill="#071823" opacity=".22"/>
+    <path d="M1132 305c92-21 145-9 204 9 45 14 99 5 151-25v70h-355v-54Z" fill="#D1C6A8" opacity=".11"/>
+    <ellipse cx="1291" cy="215" rx="151" ry="151" fill="url(#atmosphere)"/>
+    <path d="M1140 220c74 38 174 44 288-6" stroke="#D7E5D9" stroke-opacity=".18" stroke-width="2"/>
+  </g>
+  <ellipse cx="1291" cy="215" rx="244" ry="81" transform="rotate(-17 1291 215)" stroke="url(#orbit)" stroke-width="1.4"/>
+  <ellipse cx="1291" cy="215" rx="205" ry="66" transform="rotate(-17 1291 215)" stroke="#A9D7D0" stroke-opacity=".12"/>
+  <circle r="3" fill="#F5A67C">
+    <animateMotion dur="24s" repeatCount="indefinite" path="M1047 287a244 81 -17 1 0 488 0a244 81 -17 1 0 -488 0"/>
+  </circle>
+
+  <!-- Far horizon -->
+  <path d="M845 414c183-28 338-24 461 1 83 17 177 17 294-8" stroke="url(#horizon)" stroke-width="1"/>
+  <path d="M1005 431c146-15 254-12 369 3" stroke="#48C9B0" stroke-opacity=".13"/>
+
+  <!-- Identity, kept crisp and readable in both GitHub themes -->
+  <text x="112" y="127" fill="#8FB7B4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="4">TRANSMISSION  /  DHAKA, BANGLADESH</text>
+  <text x="108" y="221" fill="#F4F7F5" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.7">MD RABBI MIAH</text>
+  <rect x="112" y="249" width="76" height="3" rx="1.5" fill="#48C9B0"/>
+  <text x="112" y="291" fill="#D3E0E2" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500">Software Engineer  ·  Full-Stack Developer</text>
+  <text x="112" y="329" fill="#91A8B2" font-family="Segoe UI, Arial, sans-serif" font-size="15">Building thoughtful products, one system at a time.</text>
+</svg>
