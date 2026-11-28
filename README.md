@@ -19,10 +19,6 @@
 
 </div>
 
-<img width="100%" alt="A night sky over a quiet landscape — Md Rabbi Miah, software engineer" src="assets/interstellar-banner.svg" />
-
-<br />
-
 <b>
 
 - 🚀 Full-stack developer — Next.js, TypeScript, Node.js, practical AI
