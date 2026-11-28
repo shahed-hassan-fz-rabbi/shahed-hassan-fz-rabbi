@@ -63,7 +63,7 @@
 
 </center>
 
-<p><img width="28%" align="right" alt="Cartoon of a developer working on a laptop" src="assets/laptop-developer.gif"/></p>
+<p><img width="28%" align="right" alt="Programmer working at a laptop illustration by unDraw" src="assets/programmer-undraw.svg"/></p>
 
 - 🏖️ Favourite things
   - name = Md Rabbi Miah
