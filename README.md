@@ -6,48 +6,32 @@
   GitHub strips CSS/JS, so animation = animated SVG (SMIL) + typing-SVG + GIF.
 -->
 
-<h1 align="center">Md. Rabbi Miah</h1>
+<table width="100%">
+  <tr>
+    <td width="58%" valign="middle">
+      <h1 align="left">Md. Rabbi Miah</h1>
+      <p><strong>Full-Stack Developer</strong><br />Comilla University · CSE · Bangladesh</p>
+      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=48C9B0&left=true&vCenter=true&width=480&height=36&lines=Full-Stack+Developer;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Practical+AI+%E2%80%A2+useful+products" alt="Typing animation" /></a>
+      <p><a href="https://shahed-hassan-fz-rabbi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-48C9B0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://github.com/shahed-hassan-fz-rabbi"><img src="https://komarev.com/ghpvc/?username=shahed-hassan-fz-rabbi&style=for-the-badge&color=48C9B0" alt="Profile views" /></a></p>
+      <p>🚀 Building with Next.js, TypeScript, Node.js and practical AI<br />🌱 Exploring grounded RAG and secure authentication<br />🏆 1st Runner-Up · PROTICHAMP AI Championship 2026<br />💻 500+ problems solved, including 450+ on <a href="https://codeforces.com/profile/CodeInfinite19">Codeforces</a></p>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="assets/animated-developer.svg" width="100%" alt="Animated illustration of a male developer coding at a laptop" />
+    </td>
+  </tr>
+</table>
 
-<p align="center"><strong>Full-Stack Developer</strong> · Comilla University CSE · Bangladesh</p>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=48C9B0&center=true&vCenter=true&width=560&height=36&lines=Full-Stack+Developer;A+CSE+student+at+Comilla+University;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Practical+AI+%E2%80%A2+useful+products)](https://git.io/typing-svg)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-48C9B0?style=for-the-badge&logo=vercel&logoColor=white)](https://shahed-hassan-fz-rabbi-portfolio.vercel.app/)
-[![Profile Views](https://komarev.com/ghpvc/?username=shahed-hassan-fz-rabbi&style=for-the-badge&color=48C9B0)](https://github.com/shahed-hassan-fz-rabbi)
-
-</div>
-
-<b>
-
-- 🚀 Full-stack developer — Next.js, TypeScript, Node.js, practical AI
-- 🌱 `NOW EXPLORING` — Grounded RAG · Multi-tenant architecture · Production authentication
-- 🏆 1st Runner-Up — PROTICHAMP AI Championship 2026
-- 💻 500+ problems solved, including 450+ on [Codeforces](https://codeforces.com/profile/CodeInfinite19)
-- 🔥 Feel free to text me
-
-</b>
-
-<table align="center">
+<table align="left">
   <tbody>
     <tr>
-      <td style="text-align: center;"><a href="https://shahed-hassan-fz-rabbi-portfolio.vercel.app/" title="Portfolio" target="_blank"><img src="https://img.icons8.com/fluency/48/null/internet.png" alt="portfolio" title="Portfolio"></a><br></td>
-      <td style="text-align: center;"><a href="mailto:shahedhassan572@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/48/null/mail.png" alt="email" title="Email"></a><br></td>
-      <td style="text-align: center;"><a href="https://www.linkedin.com/in/shahed-hassan-fz-rabbi/" title="LinkedIn" target="_blank"><img src="https://img.icons8.com/fluency/48/null/linkedin.png" alt="linkedin" title="LinkedIn"></a><br></td>
-      <td style="text-align: center;"><a href="https://codeforces.com/profile/CodeInfinite19" title="Codeforces" target="_blank"><img src="https://img.icons8.com/color/48/null/code.png" alt="codeforces" title="Codeforces"></a><br></td>
-      <td style="text-align: center;"><a href="https://github.com/shahed-hassan-fz-rabbi" title="GitHub Profile" target="_blank"><img src="https://img.icons8.com/color/48/null/github--v1.png" alt="github" title="GitHub"></a><br></td>
+      <td><a href="https://shahed-hassan-fz-rabbi-portfolio.vercel.app/" title="Portfolio" target="_blank"><img src="https://img.icons8.com/fluency/48/null/internet.png" alt="portfolio" title="Portfolio"></a></td>
+      <td><a href="mailto:shahedhassan572@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/48/null/mail.png" alt="email" title="Email"></a></td>
+      <td><a href="https://www.linkedin.com/in/shahed-hassan-fz-rabbi/" title="LinkedIn" target="_blank"><img src="https://img.icons8.com/fluency/48/null/linkedin.png" alt="linkedin" title="LinkedIn"></a></td>
+      <td><a href="https://codeforces.com/profile/CodeInfinite19" title="Codeforces" target="_blank"><img src="https://img.icons8.com/color/48/null/code.png" alt="codeforces" title="Codeforces"></a></td>
+      <td><a href="https://github.com/shahed-hassan-fz-rabbi" title="GitHub Profile" target="_blank"><img src="https://img.icons8.com/color/48/null/github--v1.png" alt="github" title="GitHub"></a></td>
     </tr>
   </tbody>
 </table>
-
----
-
-- CSE undergraduate at Comilla University.
-- Full-stack developer building with Next.js, TypeScript, and Node.js.
-- Exploring practical AI, grounded RAG, and secure authentication.
-
-<br clear="right" />
 
 ---
 
@@ -124,8 +108,6 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 *Learn deeply. Structure cleanly. Deliver measurable impact.*
 
 </div>
-
-<img width="100%" alt="Small animated illustration of a developer working at a laptop" src="assets/animated-developer.svg" />
 
 <!--
   ══════════ WORKFLOWS — one-time setup, in the SAME profile repo ══════════
