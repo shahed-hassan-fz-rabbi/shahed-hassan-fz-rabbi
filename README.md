@@ -53,46 +53,7 @@
 
 ---
 
-## 01 / Selected projects
-
-### LOOP AI
-
-Voice-of-customer analytics with cited, grounded answers and three-tier access across tenant workspaces.
-
-`Next.js · Prisma · RAG · RBAC` · [Live ↗](https://project-loop-eta.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/Loop-Feedback-Analysis)
-
-### KrishiBondhu
-
-Bangla-first agriculture platform pairing NASA climate data with crop guidance, market insights, and voice assistance.
-
-`Next.js · Express · NASA POWER · Gemini` · [Live ↗](https://krishi-bondhu-blush.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/KrishiBondhu)
-
-### W2A Intelligence
-
-AI-assisted material analysis and SQL-based waste-to-recycler matching. **🥈 1st Runner-Up, PROTICHAMP AI Championship 2026.**
-
-`Next.js · MySQL · Gemini Vision` · [Live ↗](https://w2-a-intelligence-phi.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/W2A-Intelligence)
-
-### Secure Auth
-
-Authentication with TOTP two-factor verification, HTTP-only JWT cookies, reCAPTCHA, and rate limits.
-
-`Next.js · Node.js · JWT` · [Live ↗](https://secure-login-system-gold-six.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/Secure-Login-system)
-
-<details>
-<summary><strong>More work</strong> · Fable, DriveFleet, Smart Family, SkillSphere, KeenKeeper</summary>
-<br />
-
-[Fable · live](https://ebook-store-steel.vercel.app/) · [code](https://github.com/shahed-hassan-fz-rabbi/Ebook-Store)<br />
-[DriveFleet · live](https://drivefleet-nine.vercel.app/) · [code](https://github.com/shahed-hassan-fz-rabbi/drivefleet)<br />
-[Smart Family · live](https://smart-family-client.vercel.app/) · [code](https://github.com/shahed-hassan-fz-rabbi/Smart-Family-Client)<br />
-[SkillSphere · live](https://skill-sphere-xi-gules.vercel.app/) · [code](https://github.com/shahed-hassan-fz-rabbi/Skill-Sphere)<br />
-[KeenKeeper · code](https://github.com/shahed-hassan-fz-rabbi/KeenKeeper)
-
-More projects and details: [portfolio ↗](https://shahed-hassan-fz-rabbi-portfolio.vercel.app/#projects)
-</details>
-
-## 02 / Toolkit
+## Toolkit
 
 <div align="center">
 
@@ -104,7 +65,7 @@ More projects and details: [portfolio ↗](https://shahed-hassan-fz-rabbi-portfo
 **Build** &nbsp; React · Next.js · Tailwind CSS · Node.js · Express · REST APIs · Better Auth<br />
 **Data & AI** &nbsp; PostgreSQL · MongoDB · MySQL · Prisma · Gemini · Claude · grounded RAG
 
-## 03 / Education & experience
+## Education & experience
 
 | **Education** | **Experience** |
 | :--- | :--- |
@@ -118,7 +79,7 @@ More projects and details: [portfolio ↗](https://shahed-hassan-fz-rabbi-portfo
 Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks · Web Technology · Software Engineering · Cryptography · AI & Neural Networks
 </details>
 
-## 04 / Milestones
+## Milestones
 
 - 🥈 **1st Runner-Up** — PROTICHAMP AI Championship 1.0, Environment & Sustainability (2026) · [Certificate](https://drive.google.com/file/d/1EMKZoWkZ9SWz-5VTGsBf-lWfpm1Y1h0p/view?usp=drive_link)
 - 🏆 **Quarter Finalist** — National ICT Olympiad 2026 · [Certificate](https://drive.google.com/file/d/1wYc7FBUO_OELiu0H-NoyKIGINcrzRYOJ/view?usp=drive_link)
