@@ -1,5 +1,5 @@
 <!--
-  SHARAFAT-STYLE + ADVANCED — Md Rabbi Miah
+  SHARAFAT-STYLE + ADVANCED — Shahhed Hassan FZ Rabbi (Md Rabbi Miah)
   Setup: put this README.md in github.com/shahed-hassan-fz-rabbi/shahed-hassan-fz-rabbi
   + copy the whole assets/ folder next to it.
   github-metrics.svg + snake need the workflows in the comments at the bottom.
