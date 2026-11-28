@@ -28,7 +28,7 @@
 </div>
 
 <!-- Animated terminal header — Sharafat's git-header.svg, but alive: code types itself -->
-<p><img width="40%" align="right" alt="Github Header" src="assets/git-header.svg"/></p>
+<p><img width="40%" align="right" alt="Github Header" src="assets/git-header.gif"/></p>
 
 <b>
 
@@ -57,13 +57,13 @@
 <center>
 
 <!-- 3 animated project banners — Sharafat's 3-SVG row, but each one is a live project -->
-<a href="https://krishi-bondhu-blush.vercel.app/" title="KrishiBondhu"><img width="30%" alt="KrishiBondhu — NASA climate data" src="assets/card-nasa.svg"/></a>
-<a href="https://project-loop-eta.vercel.app/" title="LOOP AI"><img width="30%" alt="LOOP AI — grounded RAG" src="assets/card-rag.svg"/></a>
-<a href="https://secure-login-system-gold-six.vercel.app/" title="Secure Auth"><img width="30%" alt="Secure Auth — TOTP and JWT" src="assets/card-auth.svg"/></a>
+<a href="https://krishi-bondhu-blush.vercel.app/" title="KrishiBondhu"><img width="30%" alt="KrishiBondhu — NASA climate data" src="assets/card-nasa.gif"/></a>
+<a href="https://project-loop-eta.vercel.app/" title="LOOP AI"><img width="30%" alt="LOOP AI — grounded RAG" src="assets/card-rag.gif"/></a>
+<a href="https://secure-login-system-gold-six.vercel.app/" title="Secure Auth"><img width="30%" alt="Secure Auth — TOTP and JWT" src="assets/card-auth.gif"/></a>
 
 </center>
 
-<p><img width="28%" align="right" alt="Planet" src="assets/planet.svg"/></p>
+<p><img width="28%" align="right" alt="Planet" src="assets/planet.gif"/></p>
 
 - 🏖️ Favourite things
   - name = Md Rabbi Miah
