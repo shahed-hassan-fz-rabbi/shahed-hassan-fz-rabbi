@@ -21,17 +21,13 @@
   </tr>
 </table>
 
-<table align="left">
-  <tbody>
-    <tr>
-      <td><a href="https://shahed-hassan-fz-rabbi-portfolio.vercel.app/" title="Portfolio" target="_blank"><img src="https://img.icons8.com/fluency/48/null/internet.png" alt="portfolio" title="Portfolio"></a></td>
-      <td><a href="mailto:shahedhassan572@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/48/null/mail.png" alt="email" title="Email"></a></td>
-      <td><a href="https://www.linkedin.com/in/shahed-hassan-fz-rabbi/" title="LinkedIn" target="_blank"><img src="https://img.icons8.com/fluency/48/null/linkedin.png" alt="linkedin" title="LinkedIn"></a></td>
-      <td><a href="https://codeforces.com/profile/CodeInfinite19" title="Codeforces" target="_blank"><img src="https://img.icons8.com/color/48/null/code.png" alt="codeforces" title="Codeforces"></a></td>
-      <td><a href="https://github.com/shahed-hassan-fz-rabbi" title="GitHub Profile" target="_blank"><img src="https://img.icons8.com/color/48/null/github--v1.png" alt="github" title="GitHub"></a></td>
-    </tr>
-  </tbody>
-</table>
+<p align="left">
+  <a href="https://shahed-hassan-fz-rabbi-portfolio.vercel.app/" title="Portfolio"><img src="https://img.icons8.com/fluency/48/null/internet.png" width="36" alt="Portfolio" /></a>&nbsp;&nbsp;
+  <a href="mailto:shahedhassan572@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/48/null/mail.png" width="36" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shahed-hassan-fz-rabbi/" title="LinkedIn"><img src="https://img.icons8.com/fluency/48/null/linkedin.png" width="36" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/CodeInfinite19" title="Codeforces"><img src="https://img.icons8.com/color/48/null/code.png" width="36" alt="Codeforces" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/shahed-hassan-fz-rabbi" title="GitHub Profile"><img src="https://img.icons8.com/color/48/null/github--v1.png" width="36" alt="GitHub" /></a>
+</p>
 
 ---
 
