@@ -43,15 +43,6 @@
 
 ---
 
-<center>
-
-<!-- 3 animated project banners — Sharafat's 3-SVG row, but each one is a live project -->
-<a href="https://krishi-bondhu-blush.vercel.app/" title="KrishiBondhu"><img width="30%" alt="KrishiBondhu — NASA climate data" src="assets/card-nasa.gif"/></a>
-<a href="https://project-loop-eta.vercel.app/" title="LOOP AI"><img width="30%" alt="LOOP AI — grounded RAG" src="assets/card-rag.gif"/></a>
-<a href="https://secure-login-system-gold-six.vercel.app/" title="Secure Auth"><img width="30%" alt="Secure Auth — TOTP and JWT" src="assets/card-auth.gif"/></a>
-
-</center>
-
 <p><img width="28%" align="right" alt="Man working on a laptop — CC0 illustration from FreeSVG" src="assets/male-programmer.svg"/></p>
 
 - 🏖️ Favourite things
