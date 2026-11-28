@@ -43,8 +43,6 @@
 
 ---
 
-<p><img width="28%" align="right" alt="Man working on a laptop — CC0 illustration from FreeSVG" src="assets/male-programmer.svg"/></p>
-
 - CSE undergraduate at Comilla University.
 - Full-stack developer building with Next.js, TypeScript, and Node.js.
 - Exploring practical AI, grounded RAG, and secure authentication.
@@ -127,7 +125,7 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" alt="Animated wave footer" />
+<img width="100%" alt="Small animated illustration of a developer working at a laptop" src="assets/animated-developer.svg" />
 
 <!--
   ══════════ WORKFLOWS — one-time setup, in the SAME profile repo ══════════
