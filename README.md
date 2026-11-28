@@ -55,16 +55,29 @@
 
 ## 01 / Selected projects
 
-<div align="center">
+### LOOP AI
 
-| | |
-| :---: | :---: |
-| [![LOOP AI](https://github-readme-stats.vercel.app/api/pin/?username=shahed-hassan-fz-rabbi&repo=Loop-Feedback-Analysis&theme=dark&bg_color=07111F&border_color=48C9B0&title_color=48C9B0&icon_color=F5A67C&text_color=C9D1D9&show_owner=true)](https://project-loop-eta.vercel.app/) | [![KrishiBondhu](https://github-readme-stats.vercel.app/api/pin/?username=shahed-hassan-fz-rabbi&repo=KrishiBondhu&theme=dark&bg_color=07111F&border_color=48C9B0&title_color=48C9B0&icon_color=F5A67C&text_color=C9D1D9&show_owner=true)](https://krishi-bondhu-blush.vercel.app/) |
-| Voice-of-customer analytics with cited, grounded answers and three-tier access across tenant workspaces.<br /><sub>Next.js · Prisma · RAG · RBAC</sub><br />[🌐 Live ↗](https://project-loop-eta.vercel.app/) · [💻 Source](https://github.com/shahed-hassan-fz-rabbi/Loop-Feedback-Analysis) | Bangla-first agriculture platform pairing NASA climate data with crop guidance, market insights, and voice assistance.<br /><sub>Next.js · Express · NASA POWER · Gemini</sub><br />[🌐 Live ↗](https://krishi-bondhu-blush.vercel.app/) · [💻 Source](https://github.com/shahed-hassan-fz-rabbi/KrishiBondhu) |
-| [![W2A Intelligence](https://github-readme-stats.vercel.app/api/pin/?username=shahed-hassan-fz-rabbi&repo=W2A-Intelligence&theme=dark&bg_color=07111F&border_color=F5A67C&title_color=48C9B0&icon_color=F5A67C&text_color=C9D1D9&show_owner=true)](https://w2-a-intelligence-phi.vercel.app/) | [![Secure Auth](https://github-readme-stats.vercel.app/api/pin/?username=shahed-hassan-fz-rabbi&repo=Secure-Login-system&theme=dark&bg_color=07111F&border_color=F5A67C&title_color=48C9B0&icon_color=F5A67C&text_color=C9D1D9&show_owner=true)](https://secure-login-system-gold-six.vercel.app/) |
-| AI-assisted material analysis and SQL-based waste-to-recycler matching. **🥈 1st Runner-Up, PROTICHAMP AI Championship 2026.**<br /><sub>Next.js · MySQL · Gemini Vision</sub><br />[🌐 Live ↗](https://w2-a-intelligence-phi.vercel.app/) · [💻 Source](https://github.com/shahed-hassan-fz-rabbi/W2A-Intelligence) | Authentication with TOTP two-factor verification, HTTP-only JWT cookies, reCAPTCHA, and rate limits.<br /><sub>Next.js · Node.js · JWT</sub><br />[🌐 Live ↗](https://secure-login-system-gold-six.vercel.app/) · [💻 Source](https://github.com/shahed-hassan-fz-rabbi/Secure-Login-system) |
+Voice-of-customer analytics with cited, grounded answers and three-tier access across tenant workspaces.
 
-</div>
+`Next.js · Prisma · RAG · RBAC` · [Live ↗](https://project-loop-eta.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/Loop-Feedback-Analysis)
+
+### KrishiBondhu
+
+Bangla-first agriculture platform pairing NASA climate data with crop guidance, market insights, and voice assistance.
+
+`Next.js · Express · NASA POWER · Gemini` · [Live ↗](https://krishi-bondhu-blush.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/KrishiBondhu)
+
+### W2A Intelligence
+
+AI-assisted material analysis and SQL-based waste-to-recycler matching. **🥈 1st Runner-Up, PROTICHAMP AI Championship 2026.**
+
+`Next.js · MySQL · Gemini Vision` · [Live ↗](https://w2-a-intelligence-phi.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/W2A-Intelligence)
+
+### Secure Auth
+
+Authentication with TOTP two-factor verification, HTTP-only JWT cookies, reCAPTCHA, and rate limits.
+
+`Next.js · Node.js · JWT` · [Live ↗](https://secure-login-system-gold-six.vercel.app/) · [Source](https://github.com/shahed-hassan-fz-rabbi/Secure-Login-system)
 
 <details>
 <summary><strong>More work</strong> · Fable, DriveFleet, Smart Family, SkillSphere, KeenKeeper</summary>
