@@ -63,7 +63,7 @@
 
 </center>
 
-<p><img width="28%" align="right" alt="Programmer working at a laptop illustration by unDraw" src="assets/programmer-undraw.svg"/></p>
+<p><img width="28%" align="right" alt="Man working on a laptop — CC0 illustration from FreeSVG" src="assets/male-programmer.svg"/></p>
 
 - 🏖️ Favourite things
   - name = Md Rabbi Miah
@@ -170,11 +170,11 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 
 </div>
 
-![GitHub Snake dark](https://github.com/shahed-hassan-fz-rabbi/shahed-hassan-fz-rabbi/blob/output/github-contribution-grid-snake.svg)
-
 </details>
 
 <div align="center">
+
+<img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/shahed-hassan-fz-rabbi/shahed-hassan-fz-rabbi/output/github-contribution-grid-snake.svg" />
 
 *Learn deeply. Structure cleanly. Deliver measurable impact.*
 
