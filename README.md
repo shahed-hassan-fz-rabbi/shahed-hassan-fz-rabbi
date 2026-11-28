@@ -9,7 +9,7 @@
 <table width="100%">
   <tr>
     <td width="58%" valign="middle">
-      <h1 align="left">Md. Rabbi Miah</h1>
+      <h1 align="left">Shahhed Hassan FZ Rabbi (Md Rabbi Miah)</h1>
       <p><strong>Full-Stack Developer</strong><br />Comilla University · CSE · Bangladesh</p>
       <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=48C9B0&left=true&vCenter=true&width=480&height=36&lines=Full-Stack+Developer;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Practical+AI+%E2%80%A2+useful+products" alt="Typing animation" /></a>
       <p><a href="https://shahed-hassan-fz-rabbi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-48C9B0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://github.com/shahed-hassan-fz-rabbi"><img src="https://komarev.com/ghpvc/?username=shahed-hassan-fz-rabbi&style=for-the-badge&color=48C9B0" alt="Profile views" /></a></p>
