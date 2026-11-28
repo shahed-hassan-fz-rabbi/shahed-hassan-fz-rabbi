@@ -45,14 +45,9 @@
 
 <p><img width="28%" align="right" alt="Man working on a laptop — CC0 illustration from FreeSVG" src="assets/male-programmer.svg"/></p>
 
-- 🏖️ Favourite things
-  - name = Md Rabbi Miah
-  - university = Comilla University, CSE · 7th Semester · CGPA 3.33 / 4.00
-  - stack = Next.js + TypeScript + Node.js
-  - focus = grounded RAG · secure auth · NASA climate data
-  - favourite project = [KrishiBondhu](https://krishi-bondhu-blush.vercel.app/) 🌾
-  - hackathon = NASA Space Apps Challenge 2026 🚀
-  - motto = *Learn deeply. Structure cleanly. Deliver measurable impact.*
+- CSE undergraduate at Comilla University.
+- Full-stack developer building with Next.js, TypeScript, and Node.js.
+- Exploring practical AI, grounded RAG, and secure authentication.
 
 <br clear="right" />
 
