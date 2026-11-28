@@ -63,7 +63,7 @@
 
 </center>
 
-<p><img width="28%" align="right" alt="Lunar rover under a distant Earth" src="assets/space-rover.gif"/></p>
+<p><img width="28%" align="right" alt="Cartoon of a developer working on a laptop" src="assets/laptop-developer.gif"/></p>
 
 - 🏖️ Favourite things
   - name = Md Rabbi Miah
