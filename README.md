@@ -99,6 +99,14 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 
 </details>
 
+## Contribution activity
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/shahed-hassan-fz-rabbi/shahed-hassan-fz-rabbi/output/github-contribution-grid-snake.svg" alt="Animated contribution graph snake" />
+
+</div>
+
 <div align="center">
 
 *Learn deeply. Structure cleanly. Deliver measurable impact.*
