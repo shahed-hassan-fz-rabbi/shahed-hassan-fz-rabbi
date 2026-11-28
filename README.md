@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=48C9B0&center=true&vCenter=true&width=560&height=36&lines=Full-Stack+Developer;A+CSE+student+at+Comilla+University;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;NASA+Space+Apps+Challenge+2026)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=48C9B0&center=true&vCenter=true&width=560&height=36&lines=Full-Stack+Developer;A+CSE+student+at+Comilla+University;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Practical+AI+%E2%80%A2+useful+products)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-48C9B0?style=for-the-badge&logo=vercel&logoColor=white)](https://shahed-hassan-fz-rabbi-portfolio.vercel.app/)
 [![Profile Views](https://komarev.com/ghpvc/?username=shahed-hassan-fz-rabbi&style=for-the-badge&color=48C9B0)](https://github.com/shahed-hassan-fz-rabbi)

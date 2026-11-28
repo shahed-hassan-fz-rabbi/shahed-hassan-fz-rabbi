@@ -105,6 +105,6 @@
     <rect x="190" y="232" width="148" height="32" rx="16" fill="none" stroke="#48C9B0" stroke-width="1.5"/>
     <text x="264" y="253" text-anchor="middle" fill="#48C9B0">500+ Problems Solved</text>
     <rect x="350" y="232" width="132" height="32" rx="16" fill="none" stroke="#F5A67C" stroke-width="1.5"/>
-    <text x="416" y="253" text-anchor="middle" fill="#F5A67C">NASA Space Apps ’26</text>
+    <text x="416" y="253" text-anchor="middle" fill="#F5A67C">Practical AI</text>
   </g>
 </svg>
