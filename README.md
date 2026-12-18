@@ -47,8 +47,8 @@
 
 | **Education** | **Experience** |
 | :--- | :--- |
-| **B.Sc. Computer Science & Engineering** · Comilla University  | **IT Intern**, Software & App Engineering Wing · YSSE · Oct 2026–Present |
-| Expected June 2027 · 7th Semester · **CGPA 3.33 / 4.00** | **Web Development Intern** · Zidio Development · Jul–Oct 2026 |
+| **B.Sc. Computer Science & Engineering** · Comilla University(Sesstion 21-22)  | **IT Intern**, Software & App Engineering Wing · YSSE · Oct 2026–Present |
+| Expected June 2027 · 7th Semester  | **Web Development Intern** · Zidio Development · Jul–Oct 2026 |
 |  | **Ignite Intern** · BYSDO · Jul–Sep 2026 |
 
 <details>
