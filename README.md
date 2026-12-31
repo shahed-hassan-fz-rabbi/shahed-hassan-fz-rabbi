@@ -61,7 +61,7 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 
 - 🥈 **1st Runner-Up** — PROTICHAMP AI Championship 1.0, Environment & Sustainability (2026) · [Certificate](https://drive.google.com/file/d/1EMKZoWkZ9SWz-5VTGsBf-lWfpm1Y1h0p/view?usp=drive_link)
 - 🏆 **Quarter Finalist** — National ICT Olympiad 2026 · [Certificate](https://drive.google.com/file/d/1wYc7FBUO_OELiu0H-NoyKIGINcrzRYOJ/view?usp=drive_link)
-- 🚀 **CoU AI Hackathon 2026** · **NASA Space Apps Challenge 2026** · [Certificate](https://drive.google.com/file/d/1cNsgBbbLUwkMf_zu8TDhVwvzn1RbpvEV/view?usp=sharing)
+- 🚀 **CoU AI Hackathon 2026** ·
 - 💡 **NEXT-Gen Hackathon 2025** · [Certificate](https://drive.google.com/file/d/1S37i093ElWFQ6eWRju9bOqSG5rrt1G_F/view?usp=drive_link)
 - 💻 **500+ problems solved**, including 450+ on [Codeforces](https://codeforces.com/profile/CodeInfinite19)
 - 📜 **Certifications:** [Complete Web Development — Programming Hero](https://drive.google.com/file/d/1grwtm6oiyIM9Nz6pXeqo9S-hMeiLqrG_/view?usp=sharing) · [Zidio Development Internship](https://drive.google.com/file/d/1_6XBSj6CQ6FmLzzLszM49yXXIureSeiE/view?usp=sharing) · [BYSDO Ignite Internship](https://drive.google.com/file/d/1ERZgFoNyqCyYfuyQOVnN2P2kbTs6R05y/view?usp=sharing)
